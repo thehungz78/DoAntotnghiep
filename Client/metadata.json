@@ -1,0 +1,9 @@
+{
+  "name": "DeepTruth - Deepfake Detector & Awareness",
+  "description": "Deepfake detection, analysis, and warning platform. Raising awareness about information safety.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
